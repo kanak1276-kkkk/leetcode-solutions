@@ -357,4 +357,8 @@
 |  |
 | ------- |
 | [3411-maximum-subarray-with-equal-products](https://github.com/kanak1276-kkkk/leetcode-solutions/tree/master/3411-maximum-subarray-with-equal-products) |
+## Database
+|  |
+| ------- |
+| [0197-rising-temperature](https://github.com/kanak1276-kkkk/leetcode-solutions/tree/master/0197-rising-temperature) |
 <!---LeetCode Topics End-->
