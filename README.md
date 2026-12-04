@@ -110,6 +110,7 @@
 | [1332-remove-palindromic-subsequences](https://github.com/kanak1276-kkkk/leetcode-solutions/tree/master/1332-remove-palindromic-subsequences) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/kanak1276-kkkk/leetcode-solutions/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [2697-lexicographically-smallest-palindrome](https://github.com/kanak1276-kkkk/leetcode-solutions/tree/master/2697-lexicographically-smallest-palindrome) |
+| [3884-first-matching-character-from-both-ends](https://github.com/kanak1276-kkkk/leetcode-solutions/tree/master/3884-first-matching-character-from-both-ends) |
 ## Counting Sort
 |  |
 | ------- |
@@ -215,6 +216,7 @@
 | [2409-count-days-spent-together](https://github.com/kanak1276-kkkk/leetcode-solutions/tree/master/2409-count-days-spent-together) |
 | [2697-lexicographically-smallest-palindrome](https://github.com/kanak1276-kkkk/leetcode-solutions/tree/master/2697-lexicographically-smallest-palindrome) |
 | [3498-reverse-degree-of-a-string](https://github.com/kanak1276-kkkk/leetcode-solutions/tree/master/3498-reverse-degree-of-a-string) |
+| [3884-first-matching-character-from-both-ends](https://github.com/kanak1276-kkkk/leetcode-solutions/tree/master/3884-first-matching-character-from-both-ends) |
 ## Sliding Window
 |  |
 | ------- |
